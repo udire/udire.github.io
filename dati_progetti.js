@@ -175,12 +175,12 @@ window.PROGETTI_DATA = [
       {
         "date": "2026-10-15",
         "title": "Nota da ricordare",
-        "description": AS: 18; MM:26! Nota da ricordare",
+        "description": "AS: 18; MM:26! Nota da ricordare",
         },     
       {
         "date": "2026-11-20",
         "title": "Modalità operative per l'inizio del progetto",
-        "description": Seconda deviazione progettuale: a seguito di incontro con la committente AS tenuto il 31/10/2026, si è rivelata la difficoltà nello stabilire il contesto morfologico su cui avviare il progetto; sito collinare? pendenza ripida? terreno piano? zona fredda in montagna o zona temperata? Si rinvia tale decisione all'inizio del nuovo anno.",
+        "description": "Seconda deviazione progettuale: a seguito di incontro con la committente AS tenuto il 31/10/2026, si è rivelata la difficoltà nello stabilire il contesto morfologico su cui avviare il progetto; sito collinare? pendenza ripida? terreno piano? zona fredda in montagna o zona temperata? Si rinvia tale decisione all'inizio del nuovo anno.",
          },
       {
         "date": "2026-10-15",
