@@ -174,8 +174,8 @@ window.PROGETTI_DATA = [
             
       {
         "date": "2026-10-15",
-        "title": "Nota da ricordare",
-        "description": "AS: 18; MM:26! Nota da ricordare",
+        "title": "Easter egg progettuale",
+        "description": "AS: 18; MM:26! La committenza ha deciso che il progetto avrà inizio dalla cucina. Quale altro modo se da due pareti di dimensione 1,8m e 2,6m? Ottimo.",
         },     
       {
         "date": "2026-11-20",
