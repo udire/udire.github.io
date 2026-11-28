@@ -58,17 +58,17 @@ window.PROGETTI_DATA = [
       {
         "date": "2026-05-28",
         "title": "Concept approvato",
-        "description": "Il concept architettonico è stato approvato dal cliente con piccole osservazioni relative alla demolizione di tramezzi e alla modifica dell'impianto cucina. Si attendono riferimenti architettonici per lo sviluppo progettuale."
+        "description": "Il concept architettonico è stato approvato dal cliente con piccole osservazioni relative alla demolizione di tramezzi e alla modifica dell'impianto cucina. Si attendono riferimenti architettonici per lo sviluppo progettuale.",
       },
       {
         "date": "2026-05-02",
         "title": "Sopralluogo completato",
-        "description": "Effettuato il rilievo metrico completo dell'area di intervento. Documentazione fotografica acquisita e restituzione planimetrica in corso."
+        "description": "Effettuato il rilievo metrico completo dell'area di intervento. Documentazione fotografica acquisita e restituzione planimetrica in corso.",
       },
       {
         "date": "2026-05-01",
         "title": "Avvio progetto",
-        "description": "Prima riunione con il cliente. Definiti i requisiti principali e la tempistica indicativa del progetto."
+        "description": "Prima riunione con il cliente. Definiti i requisiti principali e la tempistica indicativa del progetto.",
       },
     ]
   },
@@ -121,7 +121,7 @@ window.PROGETTI_DATA = [
       {
         "date": "2026-04-15",
         "title": "Progetto consegnato",
-        "description": "Tutti gli elaborati finali sono stati consegnati e approvati. Il progetto è ufficialmente chiuso."
+        "description": "Tutti gli elaborati finali sono stati consegnati e approvati. Il progetto è ufficialmente chiuso.",
       }
     ]
   },
