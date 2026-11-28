@@ -69,7 +69,7 @@ window.PROGETTI_DATA = [
         "date": "2026-05-01",
         "title": "Avvio progetto",
         "description": "Prima riunione con il cliente. Definiti i requisiti principali e la tempistica indicativa del progetto."
-      }
+      },
     ]
   },
   {
@@ -115,7 +115,7 @@ window.PROGETTI_DATA = [
         "status": "completata",
         "description": "Consegna completata.",
         "progress": 100
-      }
+      },
     ],
     "updates": [
       {
