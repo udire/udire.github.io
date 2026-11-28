@@ -52,7 +52,7 @@ window.PROGETTI_DATA = [
         "status": "non_iniziata",
         "description": "Consegna degli elaborati finali, assistenza alla direzione lavori e chiusura del progetto.",
         "progress": 0
-      }
+      },
     ],
     "updates": [
       {
@@ -122,7 +122,7 @@ window.PROGETTI_DATA = [
         "date": "2026-04-15",
         "title": "Progetto consegnato",
         "description": "Tutti gli elaborati finali sono stati consegnati e approvati. Il progetto è ufficialmente chiuso.",
-      }
+      },
     ]
   },
   {
@@ -168,7 +168,7 @@ window.PROGETTI_DATA = [
         "status": "non_iniziata",
         "description": "Consegna degli elaborati finali, assistenza alla direzione lavori e chiusura del progetto.",
         "progress": 0
-      }
+      },
     ],
     "updates": [
             
@@ -206,7 +206,7 @@ window.PROGETTI_DATA = [
         "date": "2026-05-10",
         "title": "Ricerca riferimenti",
         "description": "Di tanto in tanto il sottoscritto, unitamente alla committente, si inoltrano reel carini. Sarà cura del progettista riconoscere la qualità architettonica dei manufatti senza confondersi con l'aesthetic di IG."
-      }
+      },
     ]
   },
   {
@@ -252,7 +252,7 @@ window.PROGETTI_DATA = [
         "status": "non_iniziata",
         "description": "Consegna degli elaborati finali entro il 29 agosto 2026",
         "progress": 0
-      }
+      },
     ],
     "updates": [
       {
@@ -279,7 +279,7 @@ window.PROGETTI_DATA = [
         "date": "2026-05-13",
         "title": "Studio dei nuovi elaborati",
         "description": "Per presentare le osservazioni o i contributi al Piano Urbanistico Comunale (PUC) di Capaccio Paestum, il termine standard previsto dalla normativa regionale è di 60 giorni dalla data di pubblicazione dell'avviso di adozione, avvenuta ieri 29 Giugno 2026. L'obiettivo è di: - individuare punti deboli della proposta presentata nel PUC e rinforzarli delocalizzando l'intervento su altri lotti; - A supporto della delocalizzazione degli interventi, presentare una ricca documentazione su come il territorio abbia necessità di svilupparsi verso altri luoghi, magari un nuovo quartiere popolare. Rinforzare la difesa evidenziando l'importanza del terreno nei pressi della propria abitazione; - produzione e presentazione di tutti gli elaborati finali: osservazione, relazione urbanistica, stralci cartografici."
-      }
+      },
     ]
   }
 ];
